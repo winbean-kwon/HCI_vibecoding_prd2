@@ -1,0 +1,7 @@
+{
+  "name": "오늘 점심 뭐 먹지?",
+  "description": "매일 점심 메뉴를 고민하는 직장인들을 위해 사용자의 취향과 현재 위치를 기반으로 최적의 식사 메뉴를 추천해주는 웹 서비스입니다.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
